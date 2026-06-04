@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Helpdesk Ticket Classifier</title>
+</head>
+
+<body>
+
+    <h1>Helpdesk Ticket Classifier</h1>
+
+    <form method="POST">
+
+        <textarea
+            name="ticket"
+            rows="5"
+            cols="50"
+            placeholder="Enter your issue here..."
+        ></textarea>
+
+        <br><br>
+
+        <button type="submit">
+            Predict Category
+        </button>
+
+    </form>
+
+    <h2>{{ prediction }}</h2>
+
+</body>
+
+</html>
