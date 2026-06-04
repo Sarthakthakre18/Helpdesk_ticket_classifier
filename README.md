@@ -122,44 +122,6 @@ helpdesk-ticket-classifier/
 │
 └── notebook/
     └── training.ipynb
-```
-
----
-
-## ▶️ Installation
-
-### Clone Repository
-
-```bash
-git clone https://github.com/your-username/helpdesk-ticket-classifier.git
-```
-
-### Move into Project Directory
-
-```bash
-cd helpdesk-ticket-classifier
-```
-
-### Install Dependencies
-
-```bash
-pip install -r requirements.txt
-```
-
-### Run Flask Application
-
-```bash
-python app.py
-```
-
-Open:
-
-```text
-http://127.0.0.1:5000
-```
-
-in your browser.
-
 ---
 
 ## 🔮 Future Improvements
