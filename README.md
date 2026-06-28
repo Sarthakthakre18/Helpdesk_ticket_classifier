@@ -151,7 +151,7 @@ Through this project I learned:
 
 ## 👨‍💻 Author
 
-**Shree Thakre**
+Sarthak Thakre
 
 AIML Engineering Student
 
