@@ -123,8 +123,8 @@ helpdesk-ticket-classifier/
 └── notebook/
     └── training.ipynb
 ---
-
-## 🔮 Future Improvements
+```
+# 🔮 Future Improvements
 
 * Deploy application online
 * Add deep learning models
@@ -135,7 +135,7 @@ helpdesk-ticket-classifier/
 ---
 
 ## 📚 What I Learned
-
+`
 Through this project I learned:
 
 * Text preprocessing
